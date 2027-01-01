@@ -106,3 +106,11 @@ cd tests/e2e; npm install; npx playwright install chromium; npm test
 ```
 
 Set `PW_EXE` to a Chromium executable to use an existing browser instead of the one Playwright downloads.
+
+## 🎥 Watch on YouTube
+
+[![Azure Network Security Perimeter: service tag inbound rules](https://img.youtube.com/vi/SxBr-VX_jvY/hqdefault.jpg)](https://www.youtube.com/watch?v=SxBr-VX_jvY)
+
+Related Azure content on network security controls: the video covers Network Security Perimeter service tag inbound rules, which work alongside Azure Firewall when you restrict inbound traffic.
+
+[![Subscribe on YouTube](https://img.shields.io/badge/YouTube-Subscribe-red?logo=youtube)](https://www.youtube.com/@GregorSuttie?sub_confirmation=1) New Azure and GitHub videos every week.
